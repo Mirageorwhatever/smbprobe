@@ -1,0 +1,9 @@
+{
+  "modelVersion": "6.0.0",
+  "description": "SMB capability probe for HarmonyOS",
+  "dependencies": {
+    "@isaced/libsmb2-ohos": "file:libs/libsmb2-ohos.har"
+  },
+  "devDependencies": {
+  }
+}

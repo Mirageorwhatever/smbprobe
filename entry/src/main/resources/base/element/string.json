@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "SMB capability probe module"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "SMB capability probe"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "SMB能力探测"
+    },
+    {
+      "name": "form_display_name",
+      "value": "SMB同步"
+    },
+    {
+      "name": "form_desc",
+      "value": "点击卡片一键同步"
+    }
+  ]
+}
